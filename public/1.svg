@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" 
+     viewBox="0 0 300 100" 
+     width="auto" height="40" 
+     aria-labelledby="title" role="img">
+  <title id="title">NELP Handwritten Logo Red</title>
+
+  <!-- Code brackets -->
+  <text x="10" y="65" 
+        font-family="'Caveat', 'Shadows Into Light', cursive" 
+        font-size="36" fill="#e63946">
+    &lt;/&gt;
+  </text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="25" x2="80" y2="75" 
+        stroke="#e63946" stroke-width="3"/>
+
+  <!-- Letter N -->
+  <text x="95" y="65" 
+        font-family="'Caveat', 'Shadows Into Light', cursive" 
+        font-size="40" fill="#e63946">
+    N
+  </text>
+
+  <!-- Word NELP -->
+  <text x="150" y="65" 
+        font-family="'Caveat', 'Shadows Into Light', cursive"
+        font-size="36" fill="#e63946">
+    nelp
+  </text>
+</svg>
